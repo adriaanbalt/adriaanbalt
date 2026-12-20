@@ -2,7 +2,9 @@
 
 # Hey, I'm Adriaan Balt 👋
 
-**Forward Deployed Engineer · Full-Stack · AI Workflows · Customer Engineering**
+**Forward Deploy Engineer · Full-Stack · AI Workflows · Customer Engineering**
+
+NYC · startup & SMB deployments
 
 [🌐 Website](https://www.adriaanbalt.com/) · [💼 LinkedIn](https://linkedin.com/in/adriaanbalt) · [𝕏 Twitter](https://x.com/adriaanbalt)
 
@@ -10,27 +12,33 @@
 
 ---
 
-I embed with teams, ship AI-native workflows, and own the outcome end-to-end.
+I help startup engineering teams ship **production agents** on real integrations—prototype in days, evals and traces until behavior holds, handoff so they can run it without me.
 
-## 🔨 What I'm building
+## Cora · agents on their harness
 
-- 🤖 **AI agents for enterprise CS teams at Cora** as a **Forward Deploy Engineer (contract)** — multi-step reasoning agents that connect to Salesforce, Slack, BigQuery, and email to automate workflows like EBR creation, account health scoring, and renewal management. Production system with 90% repeat usage.
-- ⚙️ **Cursor rules, skills, and hooks** for convention-heavy codebases — a structured approach to onboarding engineers faster using AI-native development tooling. [See the system →](https://github.com/adriaanbalt/diffusers)
-- 🚀 **Production AI workflows** — full-stack systems that combine LLMs, evals, and real integrations (Salesforce, Stripe, email) into something teams actually use. At enterprise scale: 11.4 sessions/user, EBR prep faster and more detailed, at-risk accounts flagged automatically.
+At **Cora** (Forward Deploy Engineer, contract, **Feb–Nov 2026**), I built **~20 production agents** on **their harness** for **~5 startup customers**—prompts, tools, skills, evals, and integrations. Work ran on **OpenAI models** through Cora’s platform (I owned delivery and outcomes; platform owned orchestration and provider caps). Deployed portfolio averaged **~11.4 sessions/user** and **~90% repeat usage**.
 
-## 🧰 Stack
+**Example agents I shipped:**
 
-- 🧑‍💻 **Languages & frameworks:** TypeScript / Next.js / React / Python / FastAPI / Vite
-- 🗄️ **Data:** PostgreSQL / Neon / Supabase / MotherDuck / DuckDB / SQLMesh / dlt / BigQuery / Snowflake / pgvector
-- ☁️ **Cloud & infra:** AWS (Lambda, S3, SES) / GCP / Vercel / Render / Hetzner / Cloudflare / Docker
-- 🧠 **AI:** LLMs in production (OpenAI, LangChain, Agno, evals, Langfuse, prompt engineering) / Cursor (rules, skills, hooks, agents, MCP)
-- 🔌 **Integrations & ops:** Salesforce / Slack / Gong / Stripe / Inngest / Sentry / Redis / Upstash / Auth0
+1. **Contact discovery & designation** — Gong, email, and Intercom into warehouse SQL; Slack digests; **human-approved** Salesforce writes (~**1,800** accounts in scope; **~400** verified POC writes after phased rollout).
+2. **Executive business review prep** — quarterly exec-sponsor prep alerts and meeting-notes capture on CRM-backed account context.
+3. **Account health scoring** — weekly health digests from CRM + warehouse fields, operator-facing Slack rollups.
+4. **Renewal notice & response triage** — scheduled renewal-window agents with email/Slack follow-through.
+5. **Post-call → tasks** — Gong calls into reviewed tasks and downstream workflow steps (event-triggered).
 
-## 💡 How I work
+—and more.
 
-I start with the real problem, not the interesting one. Ship a working version in days, harden it over weeks, hand it off so it runs without me. Every system I build is designed to be owned by someone else after I leave.
+## Also
 
-## 📌 Selected repos
+- **WeAlign** — co-founder / tech: customer calls → prototype → RFC → production; shared rules and MCP so the team shipped from one command center.
+- **[Recipe Roulette](https://www.reciperoulette.app)** — my own product on **OpenAI** (vision + chat); I operate what I ship.
+- **Cursor rules, skills, and hooks** on a convention-heavy OSS repo — how I codify patterns for other engineers. [diffusers →](https://github.com/adriaanbalt/diffusers)
+
+## How I work
+
+I start with the customer KPI and what data is actually true. Smallest proof that moves a number, **human gates** on sends and CRM writes, phased rollout, then field signal back to product when prod surprises show up.
+
+## Selected repos
 
 | Repo | What it is |
 |------|-----------|
@@ -38,3 +46,13 @@ I start with the real problem, not the interesting one. Ship a working version i
 | [repo-health-agent](https://github.com/adriaanbalt/repo-health-agent) | Production-hardened GitHub repo health scoring — deterministic scores, optional LLM explanations, fixtures, evals, CLI + dashboard |
 | [diffusers](https://github.com/adriaanbalt/diffusers) | Cursor rules + skills + hooks for onboarding engineers onto a convention-heavy library (HuggingFace diffusers) |
 | [ai.rules.prompts](https://github.com/adriaanbalt/ai.rules.prompts) | Reusable Cursor rules, hooks, and skills for common development workflows |
+
+<details>
+<summary><strong>Stack</strong> (when you need it)</summary>
+
+- **App:** TypeScript / Next.js / React / Python / FastAPI / Vite
+- **Data:** PostgreSQL / Neon / MotherDuck / DuckDB / BigQuery / Snowflake / pgvector
+- **AI:** OpenAI in production, evals (Langfuse), MCP, Cursor rules/skills/agents
+- **Integrations:** Salesforce / Slack / Gong / email / Inngest / Stripe
+
+</details>
