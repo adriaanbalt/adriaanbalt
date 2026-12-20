@@ -2,7 +2,7 @@
 
 # Hey, I'm Adriaan Balt 👋
 
-**Forward Deploy Engineer · Applied AI for startup customers · Production agents**
+**Forward Deploy Engineer · Full-Stack · AI Workflows · Customer Engineering**
 
 NYC · startup & SMB deployments
 
